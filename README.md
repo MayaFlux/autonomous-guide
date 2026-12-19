@@ -1,6 +1,10 @@
 # MayaFlux autonomous guide
 
-An agent skill for working with [MayaFlux](https://github.com/MayaFlux/MayaFlux): how the framework thinks, the idioms that build, which thread runs what, where files and shaders are found, live coding with Lila, and how to check a piece without hearing or seeing it. It is written for AI coding agents (Claude Code, Codex, Copilot and others that read `SKILL.md` skills) working with a person on a MayaFlux project.
+An agent skill for the people who make things with [MayaFlux](https://github.com/MayaFlux/MayaFlux): artists, musicians, researchers, game makers, and coders of any kind. It helps the AI working beside them widen what they can reach: pieces, instruments, installations, studies and tools that would otherwise sit just beyond their time or experience, in their own voice and on their own terms.
+
+It gives the agent (Claude Code, Codex, Copilot and others that read `SKILL.md` skills) what it needs to be useful there: how MayaFlux thinks, ideas that resist the usual output, the idioms that build, which thread runs what, where files and shaders are found, live coding with Lila, the community's modules and projects, and how to check a piece without hearing or seeing it.
+
+A developer new to MayaFlux can use it to get oriented quickly: how the framework is shaped, where things live, and what its contracts are in practice. It is not nearly enough to start changing MayaFlux itself. That takes study of the library's own context: its source and tests, its design documents and rulings, its contribution and development guides, and the wider domains it draws on, such as real-time audio, GPU programming, concurrency without locks, and C++ toolchains across platforms.
 
 The guide is versioned with MayaFlux, not with any tool. Each statement was read from the MayaFlux source and tests at the release it names, and every code snippet was compiled against that release in a stock project. The current content targets **MayaFlux 0.6.0** and marks development line differences.
 
