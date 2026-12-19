@@ -4,9 +4,11 @@ An agent skill for working with [MayaFlux](https://github.com/MayaFlux/MayaFlux)
 
 The guide is versioned with MayaFlux, not with any tool. Each statement was read from the MayaFlux source and tests at the release it names, and every code snippet was compiled against that release in a stock project. The current content targets **MayaFlux 0.6.0** and marks development line differences.
 
-## Install into a project
+## Getting it into a project
 
-Copy the `mayaflux/` folder into the agent's skill directory of the project:
+People do not need to install this by hand. In a project made by [Weave](https://github.com/MayaFlux/Weave) with an agent skill, Weave's own skill (`mayaflux-weave`) tells the agent to fetch this guide, keep it current, and fall back to a snapshot bundled with Weave (marked as possibly lagging behind) when there is no network.
+
+Any other agent installs it by placing the `mayaflux/` folder in the project's skill directory:
 
 | Agent | Destination |
 | --- | --- |
@@ -14,21 +16,14 @@ Copy the `mayaflux/` folder into the agent's skill directory of the project:
 | Codex | `.agents/skills/mayaflux/` |
 | Copilot | `.github/skills/mayaflux/` |
 
+For example, without git:
+
 ```sh
-git clone --depth 1 https://github.com/MayaFlux/autonomous-guide.git /tmp/mayaflux-guide
-mkdir -p .claude/skills
-cp -R /tmp/mayaflux-guide/mayaflux .claude/skills/mayaflux
+mkdir -p .claude/skills && curl -fsSL https://codeload.github.com/MayaFlux/autonomous-guide/tar.gz/main \
+  | tar -xz -C .claude/skills --strip-components=1 autonomous-guide-main/mayaflux
 ```
 
-```powershell
-git clone --depth 1 https://github.com/MayaFlux/autonomous-guide.git "$env:TEMP\mayaflux-guide"
-New-Item -ItemType Directory -Force .claude\skills | Out-Null
-Copy-Item -Recurse "$env:TEMP\mayaflux-guide\mayaflux" .claude\skills\mayaflux
-```
-
-To update, replace the folder with a newer copy. Local edits are yours to keep or merge.
-
-[Weave](https://github.com/MayaFlux/Weave) installs its own skill (`mayaflux-weave`) for Weave's commands, installation and shell setup. It also carries a snapshot of this guide for offline use, which may lag behind this repository.
+To update, replace the folder with a newer copy.
 
 ## Versions
 

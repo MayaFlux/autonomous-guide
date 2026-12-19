@@ -42,6 +42,6 @@ Read the source yourself, then report what you checked and what you found.
 ## Add it
 
 - A registered module: `Weave manage <project> <module_name>` checks its manifest and SDK compatibility, acquires the repository and assets, and registers it in `community.cmake`. Weave does not review the code, so the inspection above still applies. Rebuild and exercise the module in the project.
-- An unregistered module with the module layout (`community.json` and `<name>.cmake` in its root): with the person's agreement, place it under `community/<name>/` and add `<name>` on its own line in `community.cmake`.
-- Anything else, or a project to learn from: copy only the parts needed into `src/` with the person's agreement, keep its licence notice, and say where it came from.
+- An unregistered module with the module layout (`community.json` and `<name>.cmake` in its root): place it under `community/<name>/` and add `<name>` on its own line in `community.cmake`.
+- Anything else, or a project to learn from: copy only the parts needed into `src/`, keep its licence notice, and say where it came from.
 - A complete community project can be run on its own: clone it and make a project from its folder (`Weave new --from <folder> <destination>` where Weave is available).
