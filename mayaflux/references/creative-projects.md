@@ -44,7 +44,7 @@ In a project that has fetched its docs ([project context](project-context.md)) a
 | `visual_artist_starting/vision` | Vision models on camera or film: maps, outlines, grids of cells, pose |
 | `visual_artist_starting/form` | Surfaces from functions, instances, points that catch each other, mesh networks, materials |
 | `visual_artist_starting/influence` | One function read as light, height or sound, Nexus bodies, shadows |
-| `visual_artist_starting/motion` | Imported animation read at several times, smoke in a fluid volume, a skinned body from a function |
+| `visual_artist_starting/motion` | Imported animation read at several times, smoke in a fluid volume, a skinned body from a function, bodies that a grammar writes and voices |
 
 A program on a page may need files or model assets that the page names, and settings it shows. A snippet may omit settings on purpose, since `mayaflux.json` can turn on audio input and input devices without a rebuild ([essentials](api-essentials.md)). Check that the project does one or the other.
 
