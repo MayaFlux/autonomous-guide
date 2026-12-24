@@ -1,6 +1,6 @@
 # Diagnostics, fixes, and issue preparation
 
-Use the [project context reference](project-context.md) to identify the configured MayaFlux package and actual build. For a setup or package-manager failure, use Weave's own skill (`mayaflux-weave`, installed with `Weave new` or `Weave manage` and `--with-agent-skill`).
+Use the [project context reference](project-context.md) to identify the configured MayaFlux package and actual build. For a setup or package-manager failure, use Weave's own skill (`mayaflux-weave`, added with `Weave assist skill <claude|codex|copilot>`).
 
 ## Find the failing stage
 

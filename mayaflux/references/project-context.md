@@ -1,6 +1,6 @@
 # Project context and sources
 
-Read this for MayaFlux API, architecture, compatibility, or build questions. When the configured package cannot be found, use Weave's own skill (`mayaflux-weave`, installed with `Weave new` or `Weave manage` and `--with-agent-skill`) for installation and shell environment.
+Read this for MayaFlux API, architecture, compatibility, or build questions. When the configured package cannot be found, use Weave's own skill (`mayaflux-weave`, added with `Weave assist skill <claude|codex|copilot>`) for installation and shell environment.
 
 ## Identify the selected SDK
 

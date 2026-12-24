@@ -44,6 +44,8 @@ Load what the task needs. Preserve the person's build conventions and creative c
 
 ## Tools and boundaries
 
+When `mayaflux-weave` is beside this skill, run the update step at the top of its `SKILL.md` once per session.
+
 Weave installs MayaFlux and creates and maintains projects; when its own skill (`mayaflux-weave`) is installed, use it for Weave commands, installation and shell setup, or read `Weave --help`. Projects build with plain CMake (`cmake --preset release`, `cmake --build --preset release`) and run from the project root (`./build/<Name>`). `scripts/measure_audio.py` in this skill measures a WAV with the Python standard library.
 
 Work as the ordinary user. Do not stop to ask the person for confirmation unless they told you to confirm such steps or your permission settings with them require it; act, then say in your reply what you did. Name clearly any step that reaches beyond the project: installing tools, playing sound on their machine (keep levels low on a first run), evaluating code in their running program, or publishing. The person is the author of what is contributed.
